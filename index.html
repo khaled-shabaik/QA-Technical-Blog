@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QA Articles</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+        
+        .section {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .section h2 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            color: #000;
+        }
+        
+        .article-list {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+        
+        .article-list li {
+            margin-bottom: 16px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .article-list li::before {
+            content: '›';
+            position: absolute;
+            left: 0;
+            color: #666;
+            font-size: 18px;
+        }
+        
+        .article-list a {
+            color: #333;
+            text-decoration: none;
+            line-height: 1.5;
+        }
+        
+        .article-list a:hover {
+            color: #e91e63;
+        }
+        
+        .show-more {
+            color: #e91e63;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 14px;
+            margin-top: auto;
+        }
+        
+        .show-more:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="grid">
+            <div class="section">
+                <h2>AI in Testing</h2>
+                <ul class="article-list">
+                    <li><a href="#">AI in Testing Isn't Hype — It's the Future of QA Efficiency</a></li>
+                </ul>
+                <a href="#" class="show-more">Show more →</a>
+            </div>
+            
+            <div class="section">
+                <h2>Career</h2>
+                <ul class="article-list">
+                    <li><a href="#">The State of the QA Career: A Critical Perspective</a></li>
+                    <li><a href="#">4 Reasons Why QA Engineers Stagnate in Their Careers — and What to Do About It</a></li>
+                </ul>
+                <a href="#" class="show-more">Show more →</a>
+            </div>
+        </div>
+        
+        <div class="grid">
+            <div class="section">
+                <h2>Metrics & Measurements</h2>
+                <ul class="article-list">
+                    <li><a href="#">The Key to Measuring Impact in QA: Moving Beyond Mere Actions</a></li>
+                    <li><a href="#">From Bug Tallies to User Pain: A Shift in QA Thinking</a></li>
+                </ul>
+                <a href="#" class="show-more">Show more →</a>
+            </div>
+            
+            <div class="section">
+                <h2>Process</h2>
+                <ul class="article-list">
+                    <li><a href="#">Why Process Thinking Separates Great QA Engineers from the Rest</a></li>
+                    <li><a href="#">Feature Testing Process: The Crucial Role of QA in Feature Development</a></li>
+                </ul>
+                <a href="#" class="show-more">Show more →</a>
+            </div>
+        </div>
+        
+        <div class="grid">
+            <div class="section">
+                <h2>Test Planning</h2>
+                <ul class="article-list">
+                    <li><a href="#">Mini Test Planning: How to Add Rigor Without Slowing Down QA</a></li>
+                </ul>
+                <a href="#" class="show-more">Show more →</a>
+            </div>
+            
+            <div class="section">
+                <h2>Testing</h2>
+                <ul class="article-list">
+                    <li><a href="#">Testing Based on What Could Go Wrong</a></li>
+                    <li><a href="#">The Lost Art of Test Planning</a></li>
+                </ul>
+                <a href="#" class="show-more">Show more →</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
